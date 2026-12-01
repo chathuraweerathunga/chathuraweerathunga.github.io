@@ -1,16 +1,28 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;background:#000;color:#f5f5f7;font-family:-apple-system,"SF Pro Display","Inter","Helvetica Neue",Arial,sans-serif;position:relative;overflow:hidden;text-align:center}
-.top{position:absolute;top:118px;left:0;right:0;z-index:2}
-.name{font-size:28px;font-weight:600;color:#86868b;letter-spacing:-.01em}
-h1{font-size:88px;line-height:1.04;font-weight:700;letter-spacing:-.045em;margin-top:22px}
-img{position:absolute;width:940px;left:70px;top:350px;
- -webkit-mask-image:linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%);}
-.fade{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(transparent,#000 75%);z-index:1}
-.bot{position:absolute;bottom:70px;left:0;right:0;z-index:2;font-size:24px;color:#86868b;letter-spacing:-.005em}
+body{width:1080px;height:1350px;background:#000;color:#f5f5f7;font-family:-apple-system,"SF Pro Display","Inter","Helvetica Neue",Arial,sans-serif;position:relative;overflow:hidden;text-align:center;-webkit-font-smoothing:antialiased}
+.spot{position:absolute;left:50%;top:380px;width:1100px;height:1100px;transform:translateX(-50%);border-radius:50%;
+ background:radial-gradient(closest-side,rgba(255,255,255,.16),rgba(255,255,255,.05) 55%,transparent 100%)}
+.top{position:absolute;top:104px;left:0;right:0;z-index:3}
+.eye{font-size:26px;font-weight:600;letter-spacing:-.01em;display:inline-block;
+ background:linear-gradient(90deg,#ff9f0a,#ff375f 55%,#bf5af2);-webkit-background-clip:text;color:transparent}
+h1{font-size:82px;line-height:1.05;font-weight:700;letter-spacing:-.045em;margin-top:16px;
+ background:linear-gradient(180deg,#ffffff 0%,#d8d8dc 45%,#8e8e93 100%);-webkit-background-clip:text;color:transparent;padding-bottom:6px}
+.tag{font-size:34px;font-weight:500;color:#a1a1a6;letter-spacing:-.02em;margin-top:14px}
+img{position:absolute;width:900px;left:90px;top:360px;z-index:1;
+ -webkit-mask-image:linear-gradient(to right,transparent 0,#000 12%,#000 88%,transparent 100%);
+ filter:contrast(1.06) brightness(1.03)}
+.fade{position:absolute;left:0;right:0;bottom:0;height:330px;background:linear-gradient(transparent,#000 72%);z-index:2}
+.bot{position:absolute;bottom:72px;left:0;right:0;z-index:3;font-size:22px;color:#86868b;letter-spacing:.02em}
+.bot i{font-style:normal;color:#48484a;margin:0 14px}
 </style></head><body>
-<div class="top"><div class="name">Chathura Weerathunga</div><h1>Make it simple.<br>Make it matter.</h1></div>
+<div class="spot"></div>
+<div class="top">
+ <div class="eye">Software Engineer. Founder &amp; CEO.</div>
+ <h1>Chathura D Weerathunga</h1>
+ <div class="tag">Make it simple. Make it matter.</div>
+</div>
 <img src="../assets/chathura-cutout.png">
 <div class="fade"></div>
-<div class="bot">Founder of Starxio, Chimebee and Cobra Estates</div>
+<div class="bot">Starxio<i>·</i>Chimebee<i>·</i>Cobra Estates</div>
 </body></html>
