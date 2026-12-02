@@ -1,0 +1,162 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;background:#000;overflow:hidden}
+body{font-family:"Inter Display","Inter",-apple-system,sans-serif;color:#f5f5f7;-webkit-font-smoothing:antialiased;position:relative}
+.el{position:absolute;left:0;right:0;text-align:center;opacity:0;will-change:transform,opacity,filter}
+.t64{font-size:66px;font-weight:600;letter-spacing:-.035em;line-height:1.1}
+.gray{color:#86868b}
+.big{font-size:190px;font-weight:700;letter-spacing:-.055em;line-height:1}
+.grad{background:linear-gradient(90deg,#ff9f0a,#ff375f 45%,#bf5af2 75%,#5e5ce6);-webkit-background-clip:text;color:transparent;background-size:200% 100%}
+.eye{font-family:"Inter";font-size:28px;font-weight:600;color:#86868b;letter-spacing:-.005em}
+.h1{font-size:92px;font-weight:700;letter-spacing:-.045em;line-height:1.02}
+.glow{position:absolute;left:50%;top:860px;width:1300px;height:1000px;margin:-500px 0 0 -650px;border-radius:50%;opacity:0;filter:blur(40px)}
+.dev{position:absolute;left:0;top:0;width:1080px;height:1350px;opacity:0}
+.mac{position:absolute;left:80px;top:610px;width:860px}
+.scr{background:#1d1d1f;border-radius:26px 26px 6px 6px;padding:14px 14px 18px;box-shadow:0 0 0 1.5px #3a3a3c inset}
+.scr img{width:100%;display:block;border-radius:8px;aspect-ratio:16/10;object-fit:cover}
+.base{height:22px;margin:0 -50px;background:linear-gradient(#5a5a5e,#2c2c2e);border-radius:0 0 22px 22px;position:relative}
+.base:before{content:"";position:absolute;left:50%;top:0;width:150px;height:9px;margin-left:-75px;background:#1d1d1f;border-radius:0 0 10px 10px}
+.ph{position:absolute;left:770px;top:700px;width:240px;background:#2c2c2e;border-radius:46px;padding:9px;box-shadow:0 40px 80px rgba(0,0,0,.6),0 0 0 1.5px #48484a inset}
+.ph img{width:100%;display:block;border-radius:37px;aspect-ratio:520/1126;object-fit:cover}
+#me{position:absolute;left:-60px;bottom:-110px;width:1200px;opacity:0}
+.beam{position:absolute;left:50%;top:-200px;width:1400px;height:1500px;margin-left:-700px;opacity:0;
+ background:radial-gradient(50% 45% at 50% 55%,rgba(255,255,255,.20),rgba(255,255,255,.06) 55%,transparent 75%)}
+.shine{position:absolute;left:0;right:0;text-align:center;color:#fff;text-shadow:0 0 30px rgba(255,255,255,.9);-webkit-mask-image:linear-gradient(100deg,transparent 40%,#000 50%,transparent 60%);-webkit-mask-size:300% 100%;opacity:0}
+.fadeb{position:absolute;left:0;right:0;bottom:0;height:420px;background:linear-gradient(transparent,#000 85%);opacity:0}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(0,0,0,.55));pointer-events:none}
+.row{font-family:"Inter";font-size:32px;font-weight:500;color:#a1a1a6;letter-spacing:-.01em;line-height:1.75}
+.row b{color:#f5f5f7;font-weight:600}
+</style></head><body>
+
+<!-- A: opening line -->
+<div class="el t64" id="a1" style="top:560px">Every once in a while,</div>
+<div class="el t64 gray" id="a2" style="top:640px">an idea changes everything.</div>
+
+<!-- B: triplet -->
+<div class="el big" id="b1" style="top:575px">Simple.</div>
+<div class="el big" id="b2" style="top:575px">Powerful.</div>
+<div class="el big grad" id="b3" style="top:575px">Human.</div>
+
+<!-- C -->
+<div class="el t64" id="c1" style="top:560px">Four products.</div>
+<div class="el t64 gray" id="c2" style="top:640px">One belief.</div>
+
+<!-- product scenes -->
+<div class="glow" id="g"></div>
+<div class="dev" id="d">
+ <div class="mac" id="mac"><div class="scr"><img id="dk"></div><div class="base"></div></div>
+ <div class="ph" id="ph"><img id="mb"></div>
+</div>
+<div class="el eye" id="pe" style="top:150px"></div>
+<div class="el h1" id="ph1" style="top:200px"></div>
+<div class="el" id="pu" style="top:0"></div>
+
+<!-- one more thing -->
+<div class="el t64" id="omt" style="top:600px">And one more thing.</div>
+
+<!-- reveal -->
+<div class="beam" id="beam"></div>
+<img id="me" src="me-cutout.png">
+<div class="fadeb" id="fb"></div>
+<div class="el eye" id="re" style="top:150px">Software Engineer. Founder &amp; CEO.</div>
+<div class="el h1" id="rn" style="top:200px;font-size:86px">Chathura D Weerathunga</div>
+<div class="shine h1" id="rs" style="top:200px;font-size:86px">Chathura D Weerathunga</div>
+
+<!-- close -->
+<div class="el h1" id="m1" style="top:540px;font-size:100px">Make it simple.</div>
+<div class="el h1 gray" id="m2" style="top:650px;font-size:100px">Make it matter.</div>
+
+<div class="el h1" id="e1" style="top:400px;font-size:96px">Let’s build<br>what’s next.</div>
+<div class="el row" id="e2" style="top:720px"><b>Chathura D Weerathunga</b><br>+94 74 00 27 731<br>connectcdw@gmail.com<br>chathuraweerathunga.github.io</div>
+
+<div class="vig"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-cl(x),3);           // ease out cubic
+const eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+// element visible from tin to tout; fades in over din, out over dout
+function show(el,t,tin,tout,o={}){
+  const din=o.din??.9,dout=o.dout??.5,y0=o.y??30,b0=o.blur??14,s0=o.s??1;
+  const pi=eo((t-tin)/din), po=eio((t-(tout-dout))/dout);
+  const op=Math.min(pi,1-po);
+  el.style.opacity=op;
+  const y=y0*(1-pi)-(o.yo??0)*po, sc=s0+(1-s0)*pi-(o.so??.02)*po, bl=b0*(1-pi)+(o.bo??10)*po;
+  el.style.transform=`translateY(${y}px) scale(${sc})`;
+  el.style.filter=bl>.05?`blur(${bl}px)`:'none';
+  return op;
+}
+const P=[
+ {n:'starxio',t0:10.2,t1:15.2,eye:'Starxio',h:'Beyond imagination.',c:'rgba(255,55,45,.42)'},
+ {n:'chimebee',t0:15.2,t1:20.2,eye:'Chimebee',h:'Guests ask.<br>Your team delivers.',c:'rgba(212,170,80,.40)'},
+ {n:'cobra',t0:20.2,t1:25.2,eye:'Cobra Estates',h:'Home, found.',c:'rgba(30,170,110,.40)'},
+ {n:'lankaveya',t0:28.0,t1:33.0,eye:'Built for Lankaveya Travel',h:'Private journeys,<br>beautifully online.',c:'rgba(200,160,90,.38)'},
+];
+let cur='';
+const FR=window.FRAMES||'frames';
+async function render(t){
+  const w=[];
+  show($('a1'),t,.5,3.6,{din:1.2});
+  show($('a2'),t,1.7,3.6,{din:1.2});
+  show($('b1'),t,4.0,5.2,{din:.55,dout:.35,s:1.12,blur:20,y:0});
+  show($('b2'),t,5.2,6.4,{din:.55,dout:.35,s:1.12,blur:20,y:0});
+  const o3=show($('b3'),t,6.4,8.0,{din:.55,dout:.5,s:1.12,blur:20,y:0});
+  $('b3').style.backgroundPosition=`${100-cl((t-6.4)/1.6)*100}% 0`;
+  show($('c1'),t,8.2,10.0,{din:.9});
+  show($('c2'),t,8.8,10.0,{din:.9});
+
+  // product scenes
+  let p=P.find(q=>t>=q.t0-.01&&t<q.t1);
+  const d=$('d'),g=$('g');
+  if(p){
+    if(cur!==p.n){cur=p.n;$('pe').textContent=p.eye;$('ph1').innerHTML=p.h;g.style.background=`radial-gradient(closest-side,${p.c},transparent)`;}
+    const lt=t-p.t0, dur=p.t1-p.t0;
+    show($('pe'),t,p.t0+.15,p.t1,{din:.8});
+    show($('ph1'),t,p.t0+.3,p.t1,{din:.9});
+    const two=p.h.includes('<br>');
+    $('mac').style.top=(two?700:610)+'px'; $('ph').style.top=(two?790:700)+'px';
+    const inn=eo(lt/1.1), out=eio((lt-(dur-.5))/.5);
+    d.style.opacity=Math.min(inn,1-out);
+    const push=1+lt*.008;
+    d.style.transform=`translateY(${(1-inn)*120}px) scale(${push-.03*out})`;
+    d.style.filter=out>.01?`blur(${out*10}px)`:'none';
+    const pin=eo((lt-.35)/1.1);
+    $('ph').style.transform=`translateX(${(1-pin)*160}px)`;$('ph').style.opacity=pin;
+    g.style.opacity=Math.min(inn,1-out)*(0.85+0.15*Math.sin(lt*1.6));
+    const fi=Math.min(209,Math.floor(lt*30))+1, f=String(fi).padStart(4,'0');
+    const dk=$('dk'),mb=$('mb');
+    const ds=`${FR}/${p.n}-desk/${f}.jpg`, ms=`${FR}/${p.n}-mob/${f}.jpg`;
+    if(!dk.src.endsWith(ds)){dk.src=ds;w.push(dk.decode().catch(()=>{}));}
+    if(!mb.src.endsWith(ms)){mb.src=ms;w.push(mb.decode().catch(()=>{}));}
+  } else {
+    d.style.opacity=0;g.style.opacity=0;$('pe').style.opacity=0;$('ph1').style.opacity=0;
+  }
+
+  show($('omt'),t,25.6,27.8,{din:1.3,dout:.6,blur:8});
+
+  // reveal 33.2 - 39.6
+  const rt=t-33.2, rOut=eio((t-39.1)/.5), rIn=eo(rt/2.2);
+  const me=$('me');
+  me.style.opacity=t>=33.2?Math.min(rIn,1-rOut):0;
+  me.style.transform=`scale(${1.10-.10*eo(rt/5)})`;me.style.transformOrigin='45% 40%';
+  me.style.filter=`brightness(${.35+.65*eo(rt/2.4)})`;
+  $('beam').style.opacity=t>=33.0?Math.min(eo((t-33.0)/1.8),1-rOut):0;
+  $('fb').style.opacity=t>=33.2?Math.min(1,1-rOut):0;
+  show($('re'),t,35.0,39.6,{din:.9});
+  show($('rn'),t,35.4,39.6,{din:1.2,blur:18,s:1.04,y:0});
+  const sh=$('rs'), sp=cl((t-36.6)/1.4);
+  sh.style.opacity=(t>36.6&&t<38.2)?Math.sin(sp*Math.PI):0;
+  sh.style.webkitMaskPosition=`${100-sp*100}% 0`;
+
+  show($('m1'),t,39.9,42.4,{din:1});
+  show($('m2'),t,40.8,42.4,{din:1});
+  show($('e1'),t,42.7,47.0,{din:1.1,dout:.01});
+  show($('e2'),t,43.5,47.0,{din:1.1,dout:.01});
+  // global fade from black at start
+  document.body.style.opacity=1;
+  await Promise.all(w);
+}
+window.render=render;
+</script>
+</body></html>
