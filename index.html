@@ -7,13 +7,13 @@
 <meta name="description" content="Software engineer and entrepreneur. Founder &amp; CEO of Starxio, Chimebee and Cobra Estates.">
 <meta property="og:title" content="Chathura Dhananjaya Weerathunga">
 <meta property="og:description" content="Software engineer and entrepreneur. Founder &amp; CEO of Starxio, Chimebee and Cobra Estates.">
-<meta property="og:image" content="assets/chathura.jpg">
+<meta property="og:image" content="assets/chathura.jpg?v=20261217">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1d1f'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial' font-weight='700' font-size='26' fill='%23fff' text-anchor='middle'%3ECW%3C/text%3E%3C/svg%3E">
 <script>
   (function(){var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light')t='light';document.documentElement.dataset.theme=t;})();
 </script>
-<link rel="preload" as="image" href="assets/chathura-cutout.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/chathura-cutout.webp?v=20261217" type="image/webp">
 <link rel="preload" as="image" href="assets/video/brand-film.jpg?v=20261127">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,7 +78,7 @@ img,video{display:block;max-width:100%}
 .lights{position:absolute;inset:0;will-change:opacity}
 .floor{position:absolute;left:50%;bottom:-7%;width:96%;height:24%;transform:translateX(-50%);background:radial-gradient(ellipse closest-side,var(--floor),transparent);opacity:0;animation:fade-in 2s ease 1s forwards}
 @keyframes fade-in{to{opacity:1}}
-.me{position:absolute;left:50%;bottom:0;height:min(86%,820px);aspect-ratio:848/985;transform:translateX(-50%);will-change:transform}
+.me{position:absolute;left:50%;bottom:0;height:min(84%,780px);aspect-ratio:1043/1100;transform:translateX(-50%);will-change:transform}
 .me img{width:100%;height:100%;object-fit:contain;object-position:bottom;opacity:0;transform:translateY(24px);filter:brightness(0);animation:emerge 2.2s var(--ease) .75s forwards}
 @keyframes emerge{60%{opacity:1}to{opacity:1;transform:none;filter:brightness(1)}}
 .cue{position:absolute;left:50%;bottom:26px;z-index:3;width:1px;height:46px;background:linear-gradient(var(--faint),transparent);transform:translateX(-50%);opacity:0;animation:fade-in 1s ease 2.6s forwards;overflow:hidden}
@@ -307,8 +307,8 @@ footer nav a:hover{color:var(--link)}
     <div class="lights" id="lights"><span class="floor"></span></div>
     <div class="me" id="me">
       <picture>
-        <source srcset="assets/chathura-cutout.webp" type="image/webp">
-        <img src="assets/chathura-cutout.png" alt="" width="848" height="985">
+        <source srcset="assets/chathura-cutout.webp?v=20261217" type="image/webp">
+        <img src="assets/chathura-cutout.png?v=20261217" alt="" width="1043" height="1100">
       </picture>
     </div>
   </div>
@@ -527,7 +527,7 @@ degree.addEventListener('mousemove', e => { const r = degree.getBoundingClientRe
 /* brand film: autoplays (muted, as browsers require) as soon as it is on screen, and keeps trying until it runs */
 const film = document.getElementById('filmVideo'), filmBtn = document.getElementById('filmBtn'), filmFrame = document.getElementById('filmFrame');
 let filmPausedByUser = false, filmVisible = false;
-const FILM_V = '20261127';   // bump when the film changes, so browsers fetch the new file
+const FILM_V = '20261217';   // bump when the film changes, so browsers fetch the new file
 const filmSrc = () => (innerWidth <= 900 ? 'assets/video/brand-film-720.mp4' : 'assets/video/brand-film.mp4') + '?v=' + FILM_V;
 const setBtn = paused => { filmBtn.classList.toggle('paused', paused); filmBtn.setAttribute('aria-label', paused ? 'Play film' : 'Pause film'); };
 film.muted = true; film.defaultMuted = true; film.setAttribute('muted', '');
